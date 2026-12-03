@@ -2,14 +2,14 @@
  "posse": "2027-01-05",
  "eleito": null,
  "resultado": {
-  "lul": "2º TURNO",
-  "bol": "2º TURNO",
-  "rui": "NÃO ELEITO",
   "mar": "NÃO ELEITO",
-  "cai": "NÃO ELEITO",
   "cur": "NÃO ELEITO",
   "zem": "NÃO ELEITO",
-  "ren": "NÃO ELEITO"
+  "rui": "NÃO ELEITO",
+  "lul": "2º TURNO",
+  "bol": "2º TURNO",
+  "ren": "NÃO ELEITO",
+  "cai": "NÃO ELEITO"
  },
  "segundo_turno": [
   "bol",
