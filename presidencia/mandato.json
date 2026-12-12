@@ -3,15 +3,16 @@
  "eleito": null,
  "resultado": {
   "lul": "2º TURNO",
-  "bol": "NÃO ELEITO",
-  "mar": "NÃO ELEITO",
   "cur": "NÃO ELEITO",
-  "zem": "NÃO ELEITO",
-  "ren": "NÃO ELEITO",
+  "bol": "2º TURNO",
+  "mar": "NÃO ELEITO",
+  "cai": "NÃO ELEITO",
   "rui": "NÃO ELEITO",
-  "cai": "NÃO ELEITO"
+  "ren": "NÃO ELEITO",
+  "zem": "NÃO ELEITO"
  },
  "segundo_turno": [
+  "bol",
   "lul"
  ],
  "atos": []
