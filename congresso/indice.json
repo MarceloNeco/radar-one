@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-30T17:11:19Z",
- "conferido_em": "2026-12-30T17:11:19Z",
- "impressao": "8ed7ce37527dfce75d7c44335fa90f5442491a6526df67accb9217c81b86cd36",
+ "atualizado_em": "2026-12-31T17:24:55Z",
+ "conferido_em": "2026-12-31T17:24:55Z",
+ "impressao": "e2c9c839b6a84571d9081350e20a876b3aa0c415434fcbfb12cea7cc80b478ba",
  "fontes": {
   "camara": "https://dadosabertos.camara.leg.br/api/v2",
   "senado": "https://legis.senado.leg.br/dadosabertos",
@@ -1246,7 +1246,7 @@
   "PR": {
    "S": 9,
    "F": 428,
-   "mandato": 40
+   "mandato": 41
   },
   "RJ": {
    "S": 17,
